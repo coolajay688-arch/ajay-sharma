@@ -1,0 +1,40 @@
+.box{
+
+    border: 2px solid black;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.parent{
+    border: 2px solid rgb(241, 21, 21);
+    padding-top: 100px;
+
+    display: grid;
+
+    justify-content: center;
+    row-gap: 10px;
+    column-gap: 15px;
+    
+    grid-template-columns: 300px 300px 300px;
+    grid-template-rows: 400px 400px 400px;
+    
+
+
+}
+
+h1{
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+h2{
+  text-align: center;
+  font-size: 25px;
+  margin-top: 0;      
+  font-weight: normal;
+}
